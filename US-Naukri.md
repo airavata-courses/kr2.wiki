@@ -35,7 +35,7 @@ Presently we have three microservices:
 
 * Job Search - This microservice is built in Flask. The search filters entered on the Job Search page will be passed to the Flask microservice which will call the Github Jobs API and fetch the jobs based on the search parameters.
 
-* Job Reccomendation - This microservice is built in Go lang and and aims to recommend jobs based on the user preferences or search history of the user. It is currently not yet functional but we plan to implement it fully before the next assignment deadline.
+* Job Reccomendation - This microservice is built in Go lang and aims to recommend jobs based on the user preferences or search history of the user. It is currently not yet functional but we plan to implement it fully before the next assignment deadline.
 
 The front end of the application is implemented in React. All these microservices are present on separate branches and integrated with Travis CI which runs builds when a commit is pushed to these branches. 
 
