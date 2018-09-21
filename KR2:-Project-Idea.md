@@ -3,9 +3,9 @@ Engineer a job portal system that allows job seekers in the United States of Ame
 
 # Technologies
 * Microservices: 
-    1. Python 
-    2. Java 
-    3. NodeJS/ Go Lang
+    1. Flask 
+    2. NodeJS
+    3. Go Lang
 
 * DB - MongoDB
 * Front end - React 
