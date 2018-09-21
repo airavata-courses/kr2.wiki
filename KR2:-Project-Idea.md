@@ -41,9 +41,7 @@ The front end of the application is implemented in React. All these microservice
 
 # Starting the application
 
-Please follow the steps to start the project
-
-  Linux
+Please follow the steps to start the project on Linux
   * Clone our repo: git clone <kr2 repo>
   * cd kr2
   * Install ansible if not present 'sudo apt install ansible'
@@ -51,6 +49,7 @@ Please follow the steps to start the project
   * Run the ansible scripts:
        ansible-playbook 
        ansible-Linux.yml --connection=local --ask-become-pass
+
    
    
 
