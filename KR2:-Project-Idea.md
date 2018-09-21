@@ -24,3 +24,6 @@ Engineer a job portal system that allows job seekers in the United States of Ame
 
 # Napkin diagram
 ![Napkin Diagram for US-Naukri job portal](https://github.com/airavata-courses/kr2/blob/master/napkin-diag.jpg)
+
+# Architecture diagram
+![Architecture Diagram for US-Naukri job portal](https://github.com/airavata-courses/kr2/blob/master/architecture.png)
