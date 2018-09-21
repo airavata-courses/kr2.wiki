@@ -37,6 +37,21 @@ Presently we have three microservices:
 
 * Job Reccomendation - This microservice is built in Go lang and and aims to recommend jobs based on the user preferences or search history of the user. It is currently not yet functional but we plan to implement it fully before the next assignment deadline.
 
-The front end of the application is implemented in React Js. All these microservices are present on separate branches and integrated with Travis CI which runs builds when a commit is pushed to these branches. 
+The front end of the application is implemented in React. All these microservices are present on separate branches and integrated with Travis CI which runs builds when a commit is pushed to these branches. 
+
+# Starting the application
+
+Please follow the steps to start the project
+
+  Linux
+  * Clone our repo: git clone <kr2 repo>
+  * cd kr2
+  * Install ansible if not present 'sudo apt install ansible'
+  * Checkout to CI/CD branch : git checkout CI/CD
+  * Run the ansible scripts:
+       ansible-playbook 
+       ansible-Linux.yml --connection=local --ask-become-pass
+   
+   
 
    
