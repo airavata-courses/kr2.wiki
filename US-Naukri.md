@@ -42,7 +42,7 @@ The front end of the application is implemented in React. All these microservice
 # Starting the application
 
 Please follow the steps to start the project on Linux
-  * Clone our repo: git clone <kr2 repo>
+  * Clone our repo: git clone https://github.com/airavata-courses/kr2.git
   * cd kr2
   * Install ansible if not present 'sudo apt install ansible'
   * Checkout to CI/CD branch : git checkout CI/CD
