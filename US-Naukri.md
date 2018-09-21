@@ -31,7 +31,7 @@ Engineer a job portal system that allows job seekers in the United States of Ame
 # Microservices
 
 Presently we have three microservices:
-* UserProfile - This microservice is built in Node.js . It will take the users details entered in the registration form and store in the database. It will also fetch data of the user to be displayed on the User profile page. User has to enter their registered email address to access their profile page. We plan to add the login feature in the next assignment.
+* User Profile - This microservice is built in Node.js . It will take the users details entered in the registration form and store in the database. It will also fetch data of the user to be displayed on the User profile page. User has to enter their registered email address to access their profile page. We plan to add the login feature in the next assignment.
 
 * Job Search - This microservice is built in Flask. The search filters entered on the Job Search page will be passed to the Flask microservice which will call the Github Jobs API and fetch the jobs based on the search parameters.
 
