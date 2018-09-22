@@ -47,8 +47,7 @@ Please follow the steps to start the project on Linux
   * Install ansible if not present 'sudo apt install ansible'
   * Checkout to CI/CD branch : git checkout CI/CD
   * Run the ansible scripts:
-       * ansible-playbook 
-       * ansible-Linux.yml --connection=local --ask-become-pass
+       * ansible-playbook ansible-Linux.yml --connection=local --ask-become-pass
 
    
    
