@@ -90,7 +90,30 @@ Please follow the steps to start the project on Linux
        Mac/Linux : $ pip3 install -r requirements.txt
 
     3) Start the flask server
-       Mac/Linux : $ python3 server.py &   
+       Mac/Linux : $ python3 server.py &  
+
+## Starting Node server (User Profile Microservice)
+     
+     Pre-Requisites
+
+Node Installation- Mac : $ brew install node 
+More Details: http://blog.teamtreehouse.com/install-node-js-npm-mac
+
+Linux: $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash - $ sudo apt-get install -y nodejs
+ More Details: https://nodesource.com/blog/installing-node-js-tutorial-ubuntu/
+
+Steps to run the UserProfile micro service
+
+$ git clone "https://github.com/airavata-courses/kr2.git"
+
+$ cd kr2
+
+Install the node_modules dependencies
+
+$ npm install
+
+Execute the application $ node index.js
+ 
 
   ## Starting React server 
     Pre-Requisites 
@@ -114,7 +137,7 @@ Please follow the steps to start the project on Linux
         6) $ npm start
     Access the application at http://localhost:3000/
     
-   ## Starting Node server (User Profile Microservice)
+   
 
 
 
