@@ -9,7 +9,7 @@ Engineer a job portal system that allows job seekers in the United States of Ame
 
 * DB - MongoDB
 * Front end - React 
-* Apache Thrift
+
 
 
 # User Stories
@@ -59,7 +59,40 @@ Please follow the steps to start the project on Linux
        * ansible-playbook ansible-Linux.yml --connection=local --ask-become-pass
 
  If you facing issues running the ansible script or using any other platform, please follow the following steps:
-   ## Starting React server 
+   ## Starting Go-Gin Micro service 
+    Pre-Requisites
+    1) Docker installation
+       Mac : $ Follow instruction at https://docs.docker.com/docker-for-mac/install/ 
+       
+       Linux : $ git checkout JobRec_Go
+              $ ./installDocker.sh  (verified for Ubuntu 16.04)
+       For Ubuntu 18.04:
+             follow steps to install docker at https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04 
+
+
+    2) Build docker image
+       Mac/Linux : $ docker -t jobrec .
+   
+    3) Run the docker image
+       Mac/Linux : $ docker run -p 3050:3050 -it jobrec &
+    
+    4) Verify Go service is up
+        Mac/Linux : $ ps -ef | grep 3050
+
+ ## Starting Python-Flas Micro service 
+    Pre-Requisites
+    1) Python3
+       If python3 not already installed, please install it
+       Mac : $ brew install python3
+       Linux : follow steps to install python3 at https://docs.python-guide.org/starting/install3/linux/
+ 
+    2) Install python and flask dependencies
+       Mac/Linux : $ pip3 install -r requirements.txt
+
+    3) Start the flask server
+       Mac/Linux : $ python3 server.py &   
+
+  ## Starting React server 
     Pre-Requisites 
     1) Node Installation  
         Mac : $ brew install node 
