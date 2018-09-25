@@ -61,7 +61,7 @@ Please follow the steps to start the project on Linux
  If you facing issues running the ansible script or using any other platform, please follow the following steps:
    ## Starting Go-Gin Micro service 
     Pre-Requisites
-    1) Docker installation
+      Docker installation
        Mac : $ Follow instruction at https://docs.docker.com/docker-for-mac/install/ 
        
        Linux : $ git checkout JobRec_Go
@@ -69,27 +69,32 @@ Please follow the steps to start the project on Linux
        For Ubuntu 18.04:
              follow steps to install docker at https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04 
 
+    * Clone repo and execute $ cd kr2
+    * Checkout to branch JobRec_Go: $ git checkout JobRec_Go    
 
-    2) Build docker image
+    1) Build docker image
        Mac/Linux : $ docker -t jobrec .
    
-    3) Run the docker image
+    2) Run the docker image
        Mac/Linux : $ docker run -p 3050:3050 -it jobrec &
     
-    4) Verify Go service is up
+    3) Verify Go service is up
         Mac/Linux : $ ps -ef | grep 3050
 
  ## Starting Python-Flask Micro service 
     Pre-Requisites
-    1) Python3
+       Python3
        If python3 not already installed, please install it
        Mac : $ brew install python3
        Linux : follow steps to install python3 at https://docs.python-guide.org/starting/install3/linux/
- 
-    2) Install python and flask dependencies
+
+    Clone Repo and execute $ cd kr2
+    Checkout to branch JobSearch_Flask: $ git checkout JobSearch_Flask
+
+    1) Install python and flask dependencies
        Mac/Linux : $ pip3 install -r requirements.txt
 
-    3) Start the flask server
+    2) Start the flask server
        Mac/Linux : $ python3 server.py &  
 
 ## Starting Node server (User Profile Microservice)
@@ -109,12 +114,13 @@ Please follow the steps to start the project on Linux
 
        2) $ cd kr2
 
-      3) Install the node_modules dependencies
+       3) $ git checkout NodeMongo
 
-        $ npm install
+       4) Install the node_modules dependencies
+          $ npm install
 
-      4)Execute the application 
-        $ node index.js
+       5)Execute the application 
+          $ node index.js
  
 
   ## Starting React server 
