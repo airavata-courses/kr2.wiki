@@ -49,7 +49,7 @@ Please follow the steps to start the project on Linux
   * Run the ansible scripts:
        * ansible-playbook ansible-Linux.yml --connection=local --ask-become-pass
 
- For other platforms, please follow the following steps:
+ If you facing issues running the ansible script or using any other platform, please follow the following steps:
    ## Starting react server 
     Pre-Requisites 
     1) Node Installation  
@@ -73,6 +73,7 @@ Please follow the steps to start the project on Linux
     Access the application at http://localhost:3000/
     
    ## Starting Node server (User Profile Microservice)
+
 
 
 
