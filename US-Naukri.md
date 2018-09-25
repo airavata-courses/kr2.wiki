@@ -69,13 +69,14 @@ Please follow the steps to start the project on Linux
       Docker installation
        Mac : $ Follow instruction at https://docs.docker.com/docker-for-mac/install/ 
        
-       Linux : $ git checkout JobRec_Go
-              $ ./installDocker.sh  (verified for Ubuntu 16.04)
+       Linux : Clone repo and execute $ cd kr2 
+               $ git checkout JobRec_Go
+               $ ./installDocker.sh  (verified for Ubuntu 16.04)
        For Ubuntu 18.04:
              follow steps to install docker at https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04 
 
-    * Clone repo and execute $ cd kr2
-    * Checkout to branch JobRec_Go: $ git checkout JobRec_Go    
+     Clone repo and execute $ cd kr2
+     Checkout to branch JobRec_Go: $ git checkout JobRec_Go    
 
     1) Build docker image
        Mac/Linux : $ docker -t jobrec .
@@ -110,7 +111,8 @@ Please follow the steps to start the project on Linux
        Mac : $ brew install node 
        More Details: http://blog.teamtreehouse.com/install-node-js-npm-mac
 
-       Linux: $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash - $ sudo apt-get install -y nodejs
+       Linux: $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash - 
+              $ sudo apt-get install -y nodejs
        More Details: https://nodesource.com/blog/installing-node-js-tutorial-ubuntu/
 
        Steps to run the UserProfile micro service
