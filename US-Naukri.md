@@ -50,7 +50,7 @@ Please follow the steps to start the project on Linux
        * ansible-playbook ansible-Linux.yml --connection=local --ask-become-pass
 
  If you facing issues running the ansible script or using any other platform, please follow the following steps:
-   ## Starting react server 
+   ## Starting React server 
     Pre-Requisites 
     1) Node Installation  
         Mac : $ brew install node 
