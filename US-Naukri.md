@@ -52,17 +52,16 @@ Please follow the steps to start the project on Linux
  For other platforms, please follow the following steps:
    1) Starting react server <br/>
        * Pre-Requisites <br/>
-             * Node Installation <br/> 
+               Node Installation <br/> 
                      * Mac : $ brew install node<br/>
-                             More Details: http://blog.teamtreehouse.com/install-node-js-npm-mac
+                             More Details: http://blog.teamtreehouse.com/install-node-js-npm-mac <br/>
                     * Linux: $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -  
                              $ sudo apt-get install -y nodejs <br/>
-                             More Details: https://nodesource.com/blog/installing-node-js-tutorial-ubuntu/
-
-            * Install the React Application Tool: 
+                             More Details: https://nodesource.com/blog/installing-node-js-tutorial-ubuntu/ <br/>
+                Install the React Application Tool: 
                       * Linux: $ sudo npm install -g create-react-app 
-                       * Mac: $ npm install -g create-react-app
-
+                       * Mac: $ npm install -g create-react-app <br/>
+     Steps <br/>
     * git clone https://github.com/airavata-courses/kr2.git
     * cd kr2 
     * Checkout to ReactUI branch. git checkout ReactUI
