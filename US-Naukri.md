@@ -41,8 +41,8 @@ The front end of the application is implemented in React. All these microservice
 
 # Starting the application
 Pre -Requisites
- * Ansible should be installed 
-  * Installing ansible using PPA: 
+ * Ansible should be installed- 
+    * Installing ansible using PPA: 
       * sudo apt-add-repository ppa:ansible/ansible
       * sudo apt-get update
       * sudo apt-get install ansible 
