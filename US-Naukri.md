@@ -79,7 +79,7 @@ Please follow the steps to start the project on Linux
     4) Verify Go service is up
         Mac/Linux : $ ps -ef | grep 3050
 
- ## Starting Python-Flas Micro service 
+ ## Starting Python-Flask Micro service 
     Pre-Requisites
     1) Python3
        If python3 not already installed, please install it
