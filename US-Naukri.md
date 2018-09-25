@@ -45,7 +45,11 @@ Pre -Requisites
     * Installing ansible using PPA: 
       * sudo apt-add-repository ppa:ansible/ansible
       * sudo apt-get update
-      * sudo apt-get install ansible 
+      * sudo apt-get install ansible
+ * Curl 
+ * Python 2.7 
+ * pip2
+
 
 Please follow the steps to start the project on Linux
   * Clone our repo: git clone https://github.com/airavata-courses/kr2.git
