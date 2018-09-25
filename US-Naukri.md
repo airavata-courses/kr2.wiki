@@ -49,7 +49,29 @@ Please follow the steps to start the project on Linux
   * Run the ansible scripts:
        * ansible-playbook ansible-Linux.yml --connection=local --ask-become-pass
 
-   
+ For other platforms, please follow the following steps:
+ # Starting react server
+   *Pre-Requisites:
+    *Node Installation- 
+     * Mac : $ brew install node 
+                More Details: http://blog.teamtreehouse.com/install-node-js-npm-mac
+     * Linux: $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -  
+              $ sudo apt-get install -y nodejs 
+                 More Details: https://nodesource.com/blog/installing-node-js-tutorial-ubuntu/
+
+     * Install the React Application Tool: 
+          * Linux: $ sudo npm install -g create-react-app 
+          * Mac: $ npm install -g create-react-app
+
+    * git clone https://github.com/airavata-courses/kr2.git
+    * cd kr2 
+    * Checkout to ReactUI branch. git checkout ReactUI
+    * 
+ 
+
+
+
+
    
 
    
