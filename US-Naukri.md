@@ -49,9 +49,7 @@ Pre -Requisites
 
 Please follow the steps to start the project on Linux
   * Clone our repo: git clone https://github.com/airavata-courses/kr2.git
-  * cd kr2
-  * Install ansible if not present 'sudo apt install ansible'
-      
+  * cd kr2     
   * Checkout to CI/CD branch : git checkout CI/CD
   * Run the ansible scripts:
        * ansible-playbook ansible-Linux.yml --connection=local --ask-become-pass
