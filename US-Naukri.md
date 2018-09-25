@@ -49,8 +49,8 @@ Pre -Requisites
  * Curl 
  * Python 2.7 
  * pip2
- * Python3 -
-       * If python3 not already installed, please install it
+ * Python3-
+       * If python3 not already installed, please install it:
            * Mac : $ brew install python3
            * Linux : follow steps to install python3 at https://docs.python-guide.org/starting/install3/linux/
 
