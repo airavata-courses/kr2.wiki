@@ -40,34 +40,35 @@ Presently we have three microservices:
 The front end of the application is implemented in React. All these microservices are present on separate branches and integrated with Travis CI which runs builds when a commit is pushed to these branches. 
 
 # Starting the application
-Pre -Requisites
- * Ansible should be installed- 
-    * Installing ansible using PPA: 
-      * sudo apt-add-repository ppa:ansible/ansible
-      * sudo apt-get update
-      * sudo apt-get install ansible
- * Python3-
-       * If python3 not already installed, please install it:
-           * Mac : $ brew install python3
-           * Linux: follow steps to install python3 at https://docs.python-guide.org/starting/install3/linux/
 
- * Curl 
- * Python 2.7 
- * pip2
+## Starting application using Ansible
+    Pre -Requisites
+     1) Ansible should be installed- 
+           Installing ansible using PPA: 
+             * sudo apt-add-repository ppa:ansible/ansible
+             * sudo apt-get update
+             * sudo apt-get install ansible
+     2) Python3-
+           If python3 not already installed, please install it:
+             * Mac : $ brew install python3
+             * Linux: follow steps to install python3 at https://docs.python-guide.org/starting/install3/linux/
+     3) Curl 
+     4) Python 2.7 
+     5) pip2
  
-Please follow the steps to start the project on Linux
-  * Clone our repo: git clone https://github.com/airavata-courses/kr2.git
-  * cd kr2     
-  * Checkout to CI/CD branch : git checkout CI/CD
-  * Run the ansible scripts:
-       * ansible-playbook ansible-Linux.yml --connection=local --ask-become-pass
+    Please follow the steps to start the project on Linux
+           * Clone our repo: git clone https://github.com/airavata-courses/kr2.git
+           * cd kr2     
+           * Checkout to CI/CD branch : git checkout CI/CD
+           * Run the ansible script:
+                 ansible-playbook ansible-Linux.yml --connection=local --ask-become-pass
 
-  * If any of the microservice is down, it must be ports issue due to the port being already in use.
-       * For JobRecommendation_Go service - $ kill -9 $(lsof -t -i:3050)
-       * For JobSearch_Flask service - $ kill -9 $(lsof -t -i:5000)
-       * For ReactUI service - $ kill -9 $(lsof -t -i:3000)
+    If any of the microservice is down, it must be ports issue due to the port being already in use.
+           * For JobRecommendation_Go service - $ kill -9 $(lsof -t -i:3050)
+           * For JobSearch_Flask service - $ kill -9 $(lsof -t -i:5000)
+           * For ReactUI service - $ kill -9 $(lsof -t -i:3000)
 
- If you facing issues running the ansible script or using any other platform, please follow the following steps:
+ If you facing issues running the ansible script or using any other platform, please follow the below steps to install microservices manually
    ## Starting Go-Gin Micro service (Job Recommendation)
     Pre-Requisites
       Docker installation
