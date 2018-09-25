@@ -40,12 +40,13 @@ Presently we have three microservices:
 The front end of the application is implemented in React. All these microservices are present on separate branches and integrated with Travis CI which runs builds when a commit is pushed to these branches. 
 
 # Starting the application
-  Pre -Requisites
-    Ansible should be installed. 
+  Pre -Requisites <br\>
+    Ansible should be installed <br\>. 
     Installing ansible using PPA: 
       * sudo apt-add-repository ppa:ansible/ansible
       * sudo apt-get update
-      * sudo apt-get install ansible
+      * sudo apt-get install ansible 
+
 Please follow the steps to start the project on Linux
   * Clone our repo: git clone https://github.com/airavata-courses/kr2.git
   * cd kr2
