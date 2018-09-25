@@ -50,13 +50,13 @@ Please follow the steps to start the project on Linux
        * ansible-playbook ansible-Linux.yml --connection=local --ask-become-pass
 
  For other platforms, please follow the following steps:
- # Starting react server
-   *Pre-Requisites:
-    *Node Installation- 
-     * Mac : $ brew install node 
+  * Starting react server
+   * Pre-Requisites:
+    * Node Installation- 
+     * Mac : $ brew install node<br/>
                 More Details: http://blog.teamtreehouse.com/install-node-js-npm-mac
-     * Linux: $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -  
-              $ sudo apt-get install -y nodejs 
+     * Linux: $ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash - <br/>  
+              $ sudo apt-get install -y nodejs <br/>
                  More Details: https://nodesource.com/blog/installing-node-js-tutorial-ubuntu/
 
      * Install the React Application Tool: 
