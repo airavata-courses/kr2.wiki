@@ -40,9 +40,9 @@ Presently we have three microservices:
 The front end of the application is implemented in React. All these microservices are present on separate branches and integrated with Travis CI which runs builds when a commit is pushed to these branches. 
 
 # Starting the application
-  Pre -Requisites <br\>
-    Ansible should be installed <br\>. 
-    Installing ansible using PPA: 
+Pre -Requisites
+ * Ansible should be installed 
+  * Installing ansible using PPA: 
       * sudo apt-add-repository ppa:ansible/ansible
       * sudo apt-get update
       * sudo apt-get install ansible 
