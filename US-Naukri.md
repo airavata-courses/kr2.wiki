@@ -58,6 +58,11 @@ Please follow the steps to start the project on Linux
   * Run the ansible scripts:
        * ansible-playbook ansible-Linux.yml --connection=local --ask-become-pass
 
+  * If any of the microservice is down, it must be ports issue due to the port being already in use.
+       * For JobRecommendation_Go service - $ kill -9 $(lsof -t -i:3050)
+       * For JobSearch_Flask service - $ kill -9 $(lsof -t -i:5000)
+       * For ReactUI service - $ kill -9 $(lsof -t -i:3000)
+
  If you facing issues running the ansible script or using any other platform, please follow the following steps:
    ## Starting Go-Gin Micro service 
     Pre-Requisites
