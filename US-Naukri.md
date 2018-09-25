@@ -64,7 +64,7 @@ Please follow the steps to start the project on Linux
        * For ReactUI service - $ kill -9 $(lsof -t -i:3000)
 
  If you facing issues running the ansible script or using any other platform, please follow the following steps:
-   ## Starting Go-Gin Micro service 
+   ## Starting Go-Gin Micro service (Job Recommendation)
     Pre-Requisites
       Docker installation
        Mac : $ Follow instruction at https://docs.docker.com/docker-for-mac/install/ 
@@ -87,7 +87,7 @@ Please follow the steps to start the project on Linux
     3) Verify Go service is up
         Mac/Linux : $ ps -ef | grep 3050
 
- ## Starting Python-Flask Micro service 
+ ## Starting Python-Flask Micro service (Job Search)
     Pre-Requisites
        Python3
        If python3 not already installed, please install it
