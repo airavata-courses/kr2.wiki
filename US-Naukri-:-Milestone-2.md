@@ -28,6 +28,8 @@ Use Cases to validate:
     
 4. Check the already searched jobs with email ID as input : http://149.165.156.241:3000/jobinterest
           When you enter "ramya@gmail.com" you should see the list of job items searched before.
-
-5. Jenkins is running on http://149.165.170.124:8080. There are 4 jenkin pipelines designed catering to each microservice. Each pipeline has a Build , Test and Deploy stage. Build includes steps installing the dependencies, Test stage running test cases and Deploy has steps to deploy to the respective microservice instance. Deploying is done in the post stage only when the Build and test stages have passed successful. We will mail the jenkins credentials if required. 
+# Continuous Integration and Deployment
+There are 5 ( 3 microservices , 1 dev  and 1 React UI) instances running on jetstream using the openstack API.
+Jenkins is running on the dev instance at http://149.165.170.124:8080. There are 4 jenkin pipelines designed catering to each microservice. Each pipeline has a Build , Test and Deploy stage. Build includes steps installing the dependencies, Test stage running test cases and Deploy has steps to deploy to the respective microservice instance. Deploying is done in the post stage only when the Build and test stages have passed successful. As soon as any changes are pushed to a microservice branch in Github, it's associate pipeline is triggered in Jenkins where it is build and tested on the dev instance and deployed to microservice's prod instance. This is how we achieve Continuous Integration and Deployed.
+We will mail the Jenkins credentials if required. 
        
