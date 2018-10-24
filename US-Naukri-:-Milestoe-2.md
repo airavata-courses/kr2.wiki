@@ -10,7 +10,7 @@
 3. Used Jenkins for CI/CD
 
 
-You can access the http://149.165.156.241:3000/ here.
+You can access the application http://149.165.156.241:3000/ here.
 
 Use Cases to validate:
 
