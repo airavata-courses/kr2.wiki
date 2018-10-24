@@ -19,7 +19,7 @@ We are using Zookeeper to register and discover the microservices. Self registra
 There are 5 ( 3 microservices , 1 dev  and 1 React UI) instances running on jetstream using the openstack API.
 Jenkins is running on the dev instance at http://149.165.170.124:8080. There are 4 pipelines designed catering to each microservice. Each pipeline has a Build , Test and Deploy stage. Build includes steps installing the dependencies, Test has steps to run defined test cases and Deploy has steps to deploy to the remote instance where microservice has to run. Deploying is done in the post stage only when the Build and test stages have passed successful. 
 As soon as any changes are pushed to a microservice branch in Github, it's associated pipeline is triggered in Jenkins where it is build and tested on the dev instance and deployed to the microservice's prod instance. This is how we achieve Continuous Integration and Deployment.
-The 4 pipelines in Jenkins are  namely JobSearchFlask , NodeMongo, SpringBoot , ReactUi
+The 4 pipelines in Jenkins are  namely JobSearchFlask , NodeMongo, SpringBoot , ReactUI.
 We will mail the credentials for Jenkins  if required. 
 
 # Accessing Application and Uses Cases to Validate
