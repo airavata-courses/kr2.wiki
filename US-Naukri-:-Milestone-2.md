@@ -20,7 +20,7 @@ Jenkins is running on the dev instance at http://149.165.170.124:8080. There are
 As soon as any changes are pushed to a microservice branch in Github, it's associate pipeline is triggered in Jenkins where it is build and tested on the dev instance and deployed to the microservice's prod instance. This is how we achieve Continuous Integration and Deployment.
 We will mail the Jenkins credentials if required. 
 
-#Accessing Application and Uses Cases to Validate
+# Accessing Application and Uses Cases to Validate
 You can access the application http://149.165.156.241:3000/ here.
 
 Use Cases to validate:
