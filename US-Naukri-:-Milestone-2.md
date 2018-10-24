@@ -11,6 +11,7 @@
 
 
 # Service Discovery
+We are using Zookeeper to register and discover the microservices. Self registration pattern is used where in each microservice will register itself by adding it's own instance's IP address in Zookeeper node. The Client when wanting to request a microservice action, will connect to Zookeeper to identify the IP address of the instance at which the microservice is running.
 
 # Asynchronous Communication
 
