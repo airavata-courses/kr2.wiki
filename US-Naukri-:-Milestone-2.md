@@ -21,9 +21,9 @@ Use Cases to validate:
 3. User Job Search http://149.165.156.241:3000/
          Enter the job search details along with the mail ID . 
    Example : You have searched for job with email "ramya@gmail.com"
-   We are using the Github Jobs API which may not have an extensive search base to search jobs from. There might be instances where search doesn't return any results for the specified filters. The filters according to us which provide validated results are - Keyword : Python , Location : Chicago , Title: Software Developer, Limit to Full Time: Yes
-                                      Keyword : Python , Location :  ,Title: , Limit to Full Time: Yes
-                                      Keyword : Node.js , Location : New York ,Title: Software Developer , Limit to Full Time: Yes
+   We are using the Github Jobs API which may not have an extensive search base to search jobs from. There might be instances where search doesn't return any results for the specified filters. The filters according to us which provide validated results are - 1) Keyword : Python , Location : Chicago , Title: Software Developer, Limit to Full Time: Yes
+                                      2) Keyword : Python , Location :  ,Title: , Limit to Full Time: Yes
+                                      3) Keyword : Node.js , Location : New York ,Title: Software Developer , Limit to Full Time: Yes
 
     
 4. Check the already searched jobs with email ID as input : http://149.165.156.241:3000/jobinterest
