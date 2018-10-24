@@ -29,5 +29,5 @@ Use Cases to validate:
 4. Check the already searched jobs with email ID as input : http://149.165.156.241:3000/jobinterest
           When you enter "ramya@gmail.com" you should see the list of job items searched before.
 
-5 . Jenkins is running on http://149.165.170.124:8080. There are 4 jenkin pipelines designed for each microservice. We will mail the jenkins credentials if required. 
+5. Jenkins is running on http://149.165.170.124:8080. There are 4 jenkin pipelines designed for each microservice. We will mail the jenkins credentials if required. 
        
