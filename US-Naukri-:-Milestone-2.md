@@ -14,8 +14,8 @@
 We are using Zookeeper to register and discover the micro-services. Self registration pattern is used where in each microservice will register itself by adding it's own instance's IP address in Zookeeper node. When the Client application is instantiated, it will get the URI of each micro-service along with the post from Zookeeper to identify the IP address of the instance at which the micro-service is running.
 
 # Kafka
-Our present use case of kafka is to store the job interests of the user(the ob description) the user has searched.
-The Producer will send the user job interest to the kafka and when the user wants to see his job search details which he has searched for, the consumer will fetch from kafka and update it on the list with email id he has used to search the job.  
+Our present use case of kafka is to store the job interests of the user which he has searched.
+The Producer will send the user job interest (job description) to the kafka and when the user wants to see his job search details which he has searched for, the consumer will fetch from kafka and update it on the list with email id he has used to search the job.  
 
 # Asynchronous Communication
 
