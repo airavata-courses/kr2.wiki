@@ -11,7 +11,7 @@
 
 
 # Service Discovery
-We are using Zookeeper to register and discover the micro-services. Self registration pattern is used where in each microservice will register itself by adding it's own instance's IP address in Zookeeper node. When the Client application is instantiated, it will get the URI of each micro-service along with the post from Zookeeper to identify the IP address of the instance at which the micro-service is running.
+We are using Zookeeper to register and discover the micro-services. Self registration pattern is used where in each microservice will register itself by adding it's own instance's IP address in Zookeeper node. When the Client application is instantiated, it will get the URI of each micro-service along with the port from Zookeeper to identify the IP address of the instance at which the micro-service is running.
 
 # Asynchronous Communication
 We are using Kafka to implement asynchronous communication. Our present use case of kafka is to store the job interests of the user which he has searched.
