@@ -1,3 +1,6 @@
+![Architecture of micro-service with ZooKeeper, Kafka and Jenkins](https://github.com/airavata-courses/kr2/blob/master/USNaukri.png)
+
+
 # Main Goals
 
 1. Implement service discovery for the micro services
