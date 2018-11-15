@@ -1,4 +1,4 @@
-![AIRAVAT PROFILE](https://github.com/airavata-courses/kr2/blob/AiravataProfile/AIRAVATA%20PROFILING.pdf)
+![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/AIRAVATA%20PROFILING.png)
 
 
 Goal: Analyze the AIRAVATA components and its response time.
