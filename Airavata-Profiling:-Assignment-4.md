@@ -6,6 +6,12 @@ Apache Airavata
 # Detailed View of Airavata architecture
 
 # Components of Airavata architecture
+1. API-Dev Server
+2. Helix Server
+3. Orchestrator
+4. PHP Gateway Portal
+5. RabbitMQ+Zookeeper
+6. Database
 
 # Tasks Accomplished
 
