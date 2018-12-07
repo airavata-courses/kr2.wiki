@@ -1,6 +1,6 @@
 Apache Airavata
 
-High Level View of Airavata architecture.
+#High Level View of Airavata architecture.
 
 ![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/AIRAVATA%20PROFILING.png)
 
