@@ -7,6 +7,10 @@ Apache Airavata manages execution of computational scientific applications and w
 
 ![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/ExperimentCreation.png)
 
+![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/LaunchExperiment.png)
+
+![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/ExperimentProcessLifespan.png)
+
 # Components of Airavata architecture
 1. API-Dev Server
 2. Helix Server
