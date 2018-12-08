@@ -7,9 +7,10 @@ Apache Airavata is a framework that supports execution and management of computa
 ![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/AIRAVATA%20PROFILING.png)
 # Detailed View of Airavata architecture
 
+![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/ExperimentCreation.png)
 
+![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/LaunchExperiment.png)
 
-https://github.com/airavata-courses/kr2/blob/AiravataProfile/LaunchExperiment.png
 
 # Components of Airavata architecture
 1. API-Dev Server
