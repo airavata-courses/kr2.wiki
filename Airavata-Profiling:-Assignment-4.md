@@ -5,7 +5,7 @@ Apache Airavata
 ![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/AIRAVATA%20PROFILING.png)
 # Detailed View of Airavata architecture
 
-![Experiment Creation in Apache Airavata](https://github.com/airavata-courses/kr2/blob/AiravataProfile/EXPERIMENTCREATION%20.png)
+![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/ExperimentCreation.png)
 
 # Components of Airavata architecture
 1. API-Dev Server
