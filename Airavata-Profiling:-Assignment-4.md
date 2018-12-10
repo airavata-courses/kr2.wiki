@@ -11,9 +11,9 @@ Once an experiment is created, API server creates an experiments and stores it t
 
 # Detailed View of Airavata architecture
 
-<BR />
 
-![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/ExperimentCreation.png)
+
+![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/ExperimentCreation.png)\s\s
 
 Here, user submits the experiment, and the experiment with initially given details is stored to the
 database and experiment ID is created.
