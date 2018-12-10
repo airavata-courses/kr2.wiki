@@ -42,10 +42,10 @@ This is the component using which the outside users/gateway developers can commu
 Experiments are used to encapsulate information associated with a particular computational research experiment. Airavata API is responsible to create a skeletal experiment for a user and fill in the details through several update calls before launching the experiment
 
 As depicted in the API Server Component Pie Chart, 
-UserPermissionChecks : Once an experiment is submitted, several code checks are executed to check whether the user is allowed to create the experiment, using user resource profile and group resource profile to validate permission and storage criterias. 
-SaveToDataBase: Using the details submitted by the user, an experiment object is created and saved to the experiment Catalog
-ExperimentCreation: An experiment entity will be created along with the gateway  experiment description, user name, project details and also persists these details.
-ApiServerLaunch:  Once the experiment entity is created, the experiment status change will be published to RabbitMQ status publisher and Using the experiment ID of the created experiment, it will be then submitted to the gateway for execution using the RabbitMQ experiment queue.
+* UserPermissionChecks : Once an experiment is submitted, several code checks are executed to check whether the user is allowed to create the experiment, using user resource profile and group resource profile to validate permission and storage criterias. 
+* SaveToDataBase: Using the details submitted by the user, an experiment object is created and saved to the experiment Catalog
+* ExperimentCreation: An experiment entity will be created along with the gateway  experiment description, user name, project details and also persists these details.
+* ApiServerLaunch:  Once the experiment entity is created, the experiment status change will be published to RabbitMQ status publisher and Using the experiment ID of the created experiment, it will be then submitted to the gateway for execution using the RabbitMQ experiment queue.
 
 ## Orchestrator Component
 
