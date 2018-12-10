@@ -5,6 +5,8 @@ Apache Airavata manages execution of computational scientific applications and w
 ![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/Overview.png)
 # Detailed View of Airavata architecture
 
+<BR />
+
 ![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/ExperimentCreation.png)
 
 ![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/LaunchExperiment.png)
