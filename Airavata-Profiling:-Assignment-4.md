@@ -26,7 +26,7 @@ updated to RabbitMQ for execution<br><br>
 ![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/ExperimentProcessLifespan.png)
 
 When the experiment is de-queued for execution, one process is created and this process is further divided 
-into tasks and these tasks are further scheduled for execution through Helix.<br><br>
+into tasks and these tasks are further scheduled for execution through Helix. After the tasks are executed, the process status is updated which will further reflect in the experiment status<br><br>
 
 ## Components of Airavata architecture
 1. API-Dev Server
