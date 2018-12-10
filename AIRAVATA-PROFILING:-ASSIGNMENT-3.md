@@ -1,4 +1,4 @@
-![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/AIRAVATA%20PROFILING.png)
+![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/Overview.png)
 Diagram:
 When the scientist submits an experiment through the front end:
 1. API server creates an experiments and stores it to be DB.
