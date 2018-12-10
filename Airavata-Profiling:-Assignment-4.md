@@ -21,6 +21,11 @@ Apache Airavata manages execution of computational scientific applications and w
 7. Database
 
 # Tasks Accomplished
+1. Understood the workflow execution of an experiment with each Airavata component.  
+2. Added log lines in the code to analyze debug level logs.
+3. Developed a tool in Python to profile each Airavata Component by parsing the INFO and DEBUG level logs.
+4. Visualized the execution time of each component through pie charts.
+5. Analyzed the results of profiling and deduced significant observations 
 
 # Result Analysis
 
@@ -32,7 +37,6 @@ The apiserver receives the experiment inputs from the django portal and saves th
 
 ## API Server Component
 This is the component using which the outside users/gateway developers can communicate with Airavata. Airavata API is developed using Apache Thrift. Airavata establishes a trust relationship with specific gateways and defers user-level authentication and authorization decisions to the gateway. 
-
 Experiments are used to encapsulate information associated with a particular computational research experiment. Airavata API is responsible to create a skeletal experiment for a user and fill in the details through several update calls before launching the experiment
 
 As depicted in the API Server Component Pie Chart, 
@@ -41,19 +45,17 @@ SaveToDataBase: Using the details submitted by the user, an experiment object is
 ExperimentCreation: An experiment entity will be created along with the gateway  experiment description, user name, project details and also persists these details.
 ApiServerLaunch:  Once the experiment entity is created, the experiment status change will be published to RabbitMQ status publisher and Using the experiment ID of the created experiment, it will be then submitted to the gateway for execution using the RabbitMQ experiment queue.
 
-
-
-
 ## Orchestrator Component
 
 The orchestrator heart of the airavata architecture design, is the quickest component among the other three components.The Orchestrator’s role is to translate gateway-provided Experiment descriptions into specific Tasks. The gateway may fully specify the Experiment and its qualities of service.  If these are absent, however, the Orchestrator may supply these values.The Orchestrator may interact with a resource or associated information services to determine the current state of the resource.  States could include “down”, “busy”, “ok”, etc.
 
 With the available debug logs from orchestrator, we found that it uses RabbitMQ for asynchronous communication with other components such as Registry, Keycloak and also check the state of the experiment result.The Orchestrator holds a Task until the Resource it needs is available.It also holds many tasks rather than submitting them all at once to a Resource’s queuing system. Many resources limit the number of jobs that they allow in their queuing system or have other policies that may make it useful to avoid immediate submission. Orchestrator also periodically checks registry find orphaned tasks and associate them with new helix instances.We did not profile multiple experiments at the same due to time constraints.
    
-
-
 ## Helix Component
 Helix initiates mapping of processes and tasks to the compute resources and executes the task on supercomputer nodes such as TACC and IU supercomputers . This mapping is essentially handled by the Helix controller which groups all the tasks under a process and creates a DAG(Directed Acyclic Graph) of tasks representing the sequence in which the tasks would be executed.
 There are three tasks associated with the process namely: Configuring Workspace , Input Data Staging and Output Data Staging. Out of these three tasks, we found that Output Data Staging had a larger execution time and had a major share in contributing to the overall execution time of the Helix component.    
    
+# Depolyment
+
+We followed the installation steps mentioned in the documentation for deploying Airavata components on Jetstream. Although we faced many issues while running the ansible scripts for each component , we successfully managed to complete the deployment. However, there is still some issue in accessing the PGA portal through which users can create and launch experiments. We posted our issue on the dev mailing list but haven't received any help yet. Due to time constraints, we decided to focus on getting our tool ready instead of spending time in solving the issue.
 
