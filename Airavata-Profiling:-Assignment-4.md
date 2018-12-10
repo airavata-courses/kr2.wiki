@@ -29,6 +29,8 @@ Apache Airavata manages execution of computational scientific applications and w
 
 # Result Analysis
 
+![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/fullProfile.png)
+
 Airavata Profiler tool provides high level insight into the various components and their respective runtimes/execution time. Our tool is limited to profiling single experiment at a time. As of today, we have tested the tool on the api dev server against the orchestrator logs. Looking at the overall stats, it is evident that Helix is the major component contributing heavily towards the actual runtime of a single Gaussian experiment. We have used default allocation for submitting the gaussian experiment on the dev seagrid django portal. The default allocation includes  comet compute resource with 1 node count, 4 core count and 60 second wall time limit. 
 The apiserver and orchestrator are deployed on a single jetstream instance while Helix is deployed on a different jetstream instance (gfac server).
 It is not surprising to see that Helix takes the most time compared to Orchestrator and Apiserver, since Helix is the framework that actually maps the processes and tasks with compute resources and renders the results of the experiment launched.
