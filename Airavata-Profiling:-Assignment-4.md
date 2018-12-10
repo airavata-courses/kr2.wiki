@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 Apache Airavata manages execution of computational scientific applications and workflows in grid-based systems, remote clusters and cloud-based systems. 
 ## High Level View of Airavata architecture
 
