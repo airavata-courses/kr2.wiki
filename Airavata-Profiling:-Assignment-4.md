@@ -9,9 +9,18 @@ Apache Airavata manages execution of computational scientific applications and w
 
 ![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/ExperimentCreation.png)
 
+Here, user submits the experiment, and the experiment with initially given details is stored to the
+database and experiment ID is created.
+
 ![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/LaunchExperiment.png)
 
+Using the experiment ID, the experiment is further updated with other execution details and 
+updated to RabbitMQ for execution
+
 ![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/ExperimentProcessLifespan.png)
+
+When the experiment is de-queued for execution, one process is created and this process is further divided 
+into tasks and these tasks are further scheduled for execution through Helix.
 
 # Components of Airavata architecture
 1. API-Dev Server
