@@ -4,7 +4,7 @@ Apache Airavata manages execution of computational scientific applications and w
 
 ![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/Overview.png)
 
-Once an experiment is created, API server creates an experiments and stores it to be DB. Orchestrator server creates the process and tasks required for that experiment to be executed. These experiments are updated in RabbitMQ Queues along with their status. Helix manages to execute those tasks on super computer nodes to complete the process and updates the status of experiment.\s\s
+Once an experiment is created, API server creates an experiments and stores it to be DB. Orchestrator server creates the process and tasks required for that experiment to be executed. These experiments are updated in RabbitMQ Queues along with their status. Helix manages to execute those tasks on super computer nodes to complete the process and updates the status of experiment.<br><br>
 
 
 
