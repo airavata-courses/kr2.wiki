@@ -77,3 +77,8 @@ There are three tasks associated with the process namely: Configuring Workspace 
 
 We followed the installation steps mentioned in the documentation for deploying Airavata components on Jetstream. Although we faced many issues while running the ansible scripts for each component , we successfully managed to complete the deployment. However, there is still some issue in accessing the PGA portal through which users can create and launch experiments. We posted our issue on the dev mailing list but haven't received any help yet. Due to time constraints, we decided to focus on getting our tool ready instead of spending time in solving the issue.
 
+## Steps to run the profiling tool
+1. git clone <repo_id>
+2. git checkout AiravataProfile
+3. cd kr2
+4. python3 appParser_Assignment4.py
