@@ -37,12 +37,18 @@ into tasks and these tasks are further scheduled for execution through Helix. Af
 6. Registry
 7. Database
 
-### Tasks Accomplished
+## Tasks Accomplished
 1. Understood the workflow execution of an experiment with each Airavata component.  
 2. Added log lines in the code to analyze debug level logs.
 3. Developed a tool in Python to profile each Airavata Component by parsing the INFO and DEBUG level logs.
 4. Visualized the execution time of each component through pie charts.
 5. Analyzed the results of profiling and deduced significant observations 
+
+## Steps to run the profiling tool
+1. git clone <repo_id>
+2. git checkout AiravataProfile
+3. cd kr2
+4. python3 appParser_Assignment4.py
 
 ## Result Analysis
 
@@ -77,8 +83,3 @@ There are three tasks associated with the process namely: Configuring Workspace 
 
 We followed the installation steps mentioned in the documentation for deploying Airavata components on Jetstream. Although we faced many issues while running the ansible scripts for each component , we successfully managed to complete the deployment. However, there is still some issue in accessing the PGA portal through which users can create and launch experiments. We posted our issue on the dev mailing list but haven't received any help yet. Due to time constraints, we decided to focus on getting our tool ready instead of spending time in solving the issue.
 
-## Steps to run the profiling tool
-1. git clone <repo_id>
-2. git checkout AiravataProfile
-3. cd kr2
-4. python3 appParser_Assignment4.py
