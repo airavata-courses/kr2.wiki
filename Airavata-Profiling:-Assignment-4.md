@@ -18,12 +18,12 @@ Once an experiment is created, API server creates an experiments and stores it t
 Here, user submits the experiment, and the experiment with initially given details is stored to the
 database and experiment ID is created.<br><br>
 
-![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/LaunchExperiment.png)
+![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/LaunchExperimentColor.png)
 
 Using the experiment ID, the experiment is further updated with other execution details and 
 updated to RabbitMQ for execution<br><br>
 
-![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/ExperimentProcessLifespan.png)
+https://github.com/airavata-courses/kr2/blob/AiravataProfile/ExperimentProcessLifespanColor.png
 
 When the experiment is de-queued for execution, one process is created and this process is further divided 
 into tasks and these tasks are further scheduled for execution through Helix. After the tasks are executed, the process status is updated which will further reflect in the experiment status<br><br>
