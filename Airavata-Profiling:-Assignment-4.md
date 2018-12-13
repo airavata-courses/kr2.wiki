@@ -23,7 +23,7 @@ database and experiment ID is created.<br><br>
 Using the experiment ID, the experiment is further updated with other execution details and 
 updated to RabbitMQ for execution<br><br>
 
-https://github.com/airavata-courses/kr2/blob/AiravataProfile/ExperimentProcessLifespanColor.png
+![](https://github.com/airavata-courses/kr2/blob/AiravataProfile/ExperimentProcessLifespanColor.png)
 
 When the experiment is de-queued for execution, one process is created and this process is further divided 
 into tasks and these tasks are further scheduled for execution through Helix. After the tasks are executed, the process status is updated which will further reflect in the experiment status<br><br>
